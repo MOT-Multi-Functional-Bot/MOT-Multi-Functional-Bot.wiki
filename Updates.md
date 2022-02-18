@@ -1,0 +1,8 @@
+# Week 1:
+
+Within the first week the planning and the structure of the project was put in the foreground. At the beginning the different programming languages were compared in which one could write a Telegrambot, the closer choice thereby vile on Deno and Python. Finally Python was chosen, because the community and the quality of the available libraries are more mature to the current state of the art. 
+After determining the programming language, the basic construct of the Telegram bot was written, which means that the bot can already be accessed via the Telegram application, although it cannot yet fulfill any functionalities at this point. 
+For the planning of the project, it was decided that the team would split up. For @Lea-s develops a minigame where you try to guess a number and only get the hint from the bot if the number you are looking for is smaller or larger than the given number. 
+@Natibckr develops a game in which you are given different emojis and have to guess the title of a movie.
+@Fulachs will implement the game Worlde in the course of the project, in which you try to find a searched word within five attempts.
+@Nowo2000 is developing the game TicTacToe, where the user can play against the bot. 
