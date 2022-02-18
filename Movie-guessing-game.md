@@ -1,0 +1,1 @@
+In this game the user gets an emoji sequence and has to guess the corresponding movie title. 
