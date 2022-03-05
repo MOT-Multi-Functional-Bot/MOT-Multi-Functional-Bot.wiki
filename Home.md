@@ -15,3 +15,5 @@ At the moment users can start three different games by using:
 `/MovieGuessingGame`
 
 `/wordle`
+
+Get more information about each individual game by [here](https://github.com/NoWo2000/MOT-Multi-Functional-Bot/wiki/Games).
