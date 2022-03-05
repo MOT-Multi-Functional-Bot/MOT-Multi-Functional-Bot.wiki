@@ -16,4 +16,4 @@ At the moment users can start three different games by using:
 
 `/wordle`
 
-Get more information about each individual game by [here](https://github.com/NoWo2000/MOT-Multi-Functional-Bot/wiki/Games).
+Get more information about each individual game [here](https://github.com/NoWo2000/MOT-Multi-Functional-Bot/wiki/Games).
