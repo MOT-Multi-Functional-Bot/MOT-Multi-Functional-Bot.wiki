@@ -40,7 +40,7 @@ Use `/stop` to pause a running game.
 
 **Wordle is currently only available with German words!**
 
-# TicTacToe
+# TicTacToe ⭕ ❌
 
 **TicTacToe is currently not running in the main branch because of issues. To start a Version of TicTacToe localy see [TicTacToe](https://github.com/NoWo2000/MOT-Multi-Functional-Bot.git)**
 
