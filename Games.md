@@ -1,12 +1,12 @@
 # Number Game 1️⃣2️⃣3️⃣
-In the Number Game, the user can guess a number selected by the Bot. The user has an infinite amounts of attempts to guess the number, if he guesses the number the Bot will show the needed attempts.
+In the Number Game, the user can guess a number selected by the MOT. The user has an infinite amounts of attempts to guess the number, if he guesses the number the MOT will show the needed attempts.
 
 To start a Number Game, use `/numbergame`. The Bot will then choose a number in the range of 1-100.
 
 To guess a number, use `/numb` followed by your guess: `/numb 42`.
 
-If the user wants to set a new the number range for the Bot, use `/newnum` and a new range: `/newnum 1000`. The Bot will then select a new number in the given range.
-The user can only select a new Range once every game. After the new number was set, the number of tries will be reset.
+If the user wants to set a new the number range for the MOT, use `/newnum` and a new range: `/newnum 1000`. The MOT will then select a new number in the given range.
+The user can only select a new range once every game. After the new number was set, the number of tries will be reset.
 
 To stop a running Number Game, use `/stopnumbergame`.
 
@@ -17,15 +17,15 @@ To stop a running Number Game, use `/stopnumbergame`.
 
 The Movie Guessing Game is a game in which the User is provided a string of Emojis and has to guess the correct movie title. For this implementation the user can choose between to game play modes:
 
-`\Easy`: In this mode the user has one guess and gets provided with 3-4 answer options through the keyboard (!! Does not work for the web application of telegram!!) and has to pick one of them
+`/Easy`: In this mode the user has one guess and gets provided with 3-4 answer options through the keyboard (!! Does not work for the web application of telegram!!) and has to pick one of them
 
-`\Hard`: In this mode the user has to guess the correct movie title with a free text input field and gets no further tips. Also, the user is only allowed five guesses
+`/Hard`: In this mode the user has to guess the correct movie title with a free text input field and gets no further tips. Also, the user is only allowed five guesses
 
 After choosing the play mode the user gets provided with the string and depending on the play mode has 1-5 guesses to guess the movie title correctly. The user does not need any special command to submit guesses.
 
 If the user desires to stop the game before it is finished, the command:
 
-`\stopgame`: stops the game immediately
+`/stopgame`: stops the game immediately
 
 can be used.
 
