@@ -17,3 +17,7 @@ After the planning phase, the individual members started to implement the indivi
 
 For a proper solution of this problem by means of the open source community, an issue was created which specifies the error.
 ([TicTacToe Issue](https://github.com/NoWo2000/MOT-Multi-Functional-Bot/issues/4))
+
+After the functional games ran successfully, they were merged into the main branch and published with a release.
+
+Furthermore, it was considered what happens when the bot is used by several users simultaneously. It turned out that the one allocated CPU core is divided by the number of users, and thus the performance suffers depending on the CPU from a number of 10 users. So one possibility for the future would be to extend the code so that the users are collected in groups of ten and a new process is started for them. With 20 players, this would be 2 processes with 10 threads each.
