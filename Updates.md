@@ -12,6 +12,7 @@ For the planning of the project, it was decided that the team would split up.
 - @Nowo2000 is developing the game TicTacToe, where the user can play against the bot. 
 
 For the further course of the implementation, the following structure was used as a guideline so that the project can be expanded systematically and in a structured way. 
+
 ![image](https://user-images.githubusercontent.com/56127795/158974052-9ad8f886-7734-4241-8a0f-20b544260d81.png)
 
 # Implementation
@@ -27,6 +28,7 @@ Furthermore, it was considered what happens when the bot is used by several user
 ([Multiprocessing Issue](https://github.com/NoWo2000/MOT-Multi-Functional-Bot/issues/53))
 
 The following illustration shows a section of how the individual branches were used to put the project together like a puzzle. 
+
 ![image](https://user-images.githubusercontent.com/56127795/158974400-48281aac-6fe4-4f12-9b04-a67cf9afc5fe.png)
 
 
@@ -34,4 +36,5 @@ The following illustration shows a section of how the individual branches were u
 # Testing
 
 As with the rest of the project, an orderly and consistent structure for testing should be established. A "testing" directory was created with subfolders that have a uniform naming convention (test_FEATURE/GAME) and in these folders there is a test_FILENAME.py file for each file in which the unit tests for a file are located. 
+
 ![image](https://user-images.githubusercontent.com/56127795/158973937-7e8085bd-da32-4249-8575-7932658c2660.png)
