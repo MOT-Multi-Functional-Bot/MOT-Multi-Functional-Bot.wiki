@@ -5,7 +5,7 @@ To start a Number Game use `/numbergame`. The Bot will then choose a number in r
 
 To guess a number use `/numb` followed by your guess: `/numb 42`.
 
-If the user wants to change the numberrange of the chosen number from the Bot, use `/newnum` and a new range: `/newnum 1000`.
+If the user wants to set a new the numberrange for the Bot use `/newnum` and a new range: `/newnum 1000`. The Bot will then select a new number in the given range.
 The user can only choose a new Range once every game. After the new number was set, the number of tries will be reset.
 
 To stop a running Number Game use `/stopnumbergame`.
