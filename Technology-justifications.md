@@ -12,7 +12,7 @@ To improve usability for the user, and their experience when working with this r
 # Description of the tools and justification of their use.
 ## Technology Flexibility
 The project started and finished in the programming language python. In the development, the topic "outside developers contributing their own game" came up. In which case, the developer has to know how to code in python to add his own game.
-Because we want to support many programming languages, the concept of microservices was considerd. In the further course of the project, the architecture of python can be extended to microservices in order to offer developers an easy way to add their own games.
+Because we want to support many programming languages, the concept of microservices was considered. In the further course of the project, the architecture of python can be extended to microservices in order to offer developers an easy way to add their own games.
 
 ## Python
 We decided to use Python for the development of this project, because there is a large community and a very extensive set of functions and libraries available in python for the development of a Telegram bot.
