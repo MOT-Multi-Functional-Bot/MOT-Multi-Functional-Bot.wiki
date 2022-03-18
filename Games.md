@@ -1,14 +1,14 @@
 # Number Game 1️⃣2️⃣3️⃣
 In the Number Game, the user can guess a number selected by the Bot. The user has an infinite amounts of attempts to guess the number, if he guesses the number the Bot will show the needed attempts.
 
-To start a Number Game use `/numbergame`. The Bot will then choose a number in range of 1-100.
+To start a Number Game, use `/numbergame`. The Bot will then choose a number in the range of 1-100.
 
-To guess a number use `/numb` followed by your guess: `/numb 42`.
+To guess a number, use `/numb` followed by your guess: `/numb 42`.
 
-If the user wants to set a new the numberrange for the Bot use `/newnum` and a new range: `/newnum 1000`. The Bot will then select a new number in the given range.
-The user can only choose a new Range once every game. After the new number was set, the number of tries will be reset.
+If the user wants to set a new the number range for the Bot, use `/newnum` and a new range: `/newnum 1000`. The Bot will then select a new number in the given range.
+The user can only select a new Range once every game. After the new number was set, the number of tries will be reset.
 
-To stop a running Number Game use `/stopnumbergame`.
+To stop a running Number Game, use `/stopnumbergame`.
 
 
 
