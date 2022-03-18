@@ -1,4 +1,4 @@
-# Planing:
+# Planing
 
 Within the first week, the planning and the structure of the project was put in the foreground. At the beginning the different programming languages were compared in which one could write a Telegram bot, the closer choice thereby vile on Deno and Python. Finally, Python was chosen, because the community and the quality of the available libraries are more mature as the current state of the art. 
 After determining the programming language, the basic construct of the Telegram bot was written, which means that the bot can already be accessed via the Telegram application, although it cannot yet fulfill any functionalities at this point.
@@ -14,3 +14,6 @@ For the planning of the project, it was decided that the team would split up.
 # Implementation
 
 After the planning phase, the individual members started to implement the individual functionalities. The Worlde game, the Numberguessing game and the Movieguessing game were successfully implemented. However, there were problems with the implementation of the TicTacToe game. At the moment, it is only possible to play the TicTacToe game if you start the system locally and enter the data manually in the console, as it is not yet possible to pass on the user's input from Telegram to the programme in such a way that it can be processed properly.
+
+For a proper solution of this problem by means of the open source community, an issue was created which specifies the error.
+([TicTacToe Issue](https://github.com/NoWo2000/MOT-Multi-Functional-Bot/issues/4))
