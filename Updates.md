@@ -11,3 +11,6 @@ For the planning of the project, it was decided that the team would split up.
 - @Fulachs will implement the game Worlde in the course of the project, in which you try to find a searched word within five attempts.
 - @Nowo2000 is developing the game TicTacToe, where the user can play against the bot. 
 
+# Implementation
+
+After the planning phase, the individual members started to implement the individual functionalities. The Worlde game, the Numberguessing game and the Movieguessing game were successfully implemented. However, there were problems with the implementation of the TicTacToe game. At the moment, it is only possible to play the TicTacToe game if you start the system locally and enter the data manually in the console, as it is not yet possible to pass on the user's input from Telegram to the programme in such a way that it can be processed properly.
