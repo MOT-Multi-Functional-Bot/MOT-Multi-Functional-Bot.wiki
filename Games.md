@@ -40,7 +40,7 @@ Get instruction on how to play using `/howto`.
 
 To start a game, use `/wordle`.
 
-To take a guess, use `/guess` followed by the word i.e. `/guess apfel`.
+To take a guess, use `/guess` followed by the word i.e. `/guess apple`.
 
 With `/stats` you can see how you performed while playing the game!
 
