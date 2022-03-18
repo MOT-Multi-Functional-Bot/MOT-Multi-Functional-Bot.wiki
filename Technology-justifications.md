@@ -10,8 +10,13 @@ In principle, GitHub offers two ways of documenting, either with the help of a R
 To improve usability for the user, and their experience when working with this repository, what has been implemented in this repo is defined within certain topics separated by headings. 
 
 # Description of the tools and justification of their use.
+## Technology Flexibility
+The project started and finished in the programming language python. In the development the topic "outside developers contibuting their own game" came up. In which case the developer has to know how to code in python to add his own game.
+Becasue we want to support many programminglanguages, the concept of microservieces wasconsiderd. In the further course of the project, the architecture of python can be extended to microservieces in order to offer developers an easy way to add their own games.
+
+Translated with www.DeepL.com/Translator (free version)
 ## Python
 We decided to use Python for the development of this project, because there is a large community and a very extensive set of functions and libraries available in python for the development of a Telegram bot.
 
-# Scaling of the bot
+## Scaling of the bot
 At the moment, the bot is not multiprocessed, which means that performance suffers when there are 20 players in parallel. In the future, one could try to design the code in such a way that it is multiprocessed, so that several CPU cores with several threats could be used, which would increase usability.
