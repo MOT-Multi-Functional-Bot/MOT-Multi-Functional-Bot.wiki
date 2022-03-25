@@ -48,14 +48,10 @@ Use `/stop` to pause a running game.
 
 # TicTacToe ⭕ ❌
 
-**TicTacToe is currently not running in the main branch because of issues. To start a Version of TicTacToe locally see [TicTacToe](https://github.com/NoWo2000/MOT-Multi-Functional-Bot.git)**
+The players take turns placing their characters (i.e. circles) in the empty boxes on the board. The aim is to place their own sign three times in a row, in a column or in a diagonal. The first person to succeed wins. The opponent is an intelligent programme in the background.
 
-TicTacToe is currently still under development, as there are some problems with the implementation of the input of commands. 
-At the moment, the game can be started exactly once per user with the command 
+`/tic` starts a new TicTacToe game
 
-`/tic` and ended again with the command 
+`/stoptic` ends a running TicTacToe game 
 
-`/stop`. During a game session, the command 
-
-`/guess` can be used to specify the position on which the player would like to place his or her symbol, whereby it should be noted that the input corresponds to the following norm {0-2},{0-2}.
-Currently, it is not possible to process the input of the `/guess` command properly.
+`/pos [1-3],[1-3]` can be used to specify the position on which the player would like to place his or her symbol, whereby it should be noted that the input corresponds to the following norm {1-3},{1-3}.
