@@ -6,7 +6,7 @@ The basic commands are among others:
 
 `/start`: With start the bot is started and the functionalities of the bot can be used.
 
-`/help`:  The help command can be used to determine what options are available in the following.
+`/help`: The help command can be used to determine what options are available in the following.
 
 At the moment users can start three different games by using: 
 
