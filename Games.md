@@ -48,7 +48,7 @@ Use `/stop` to pause a running game.
 
 # TicTacToe ⭕ ❌
 
-**TicTacToe is currently not running in the main branch because of issues. To start a Version of TicTacToe localy see [TicTacToe](https://github.com/NoWo2000/MOT-Multi-Functional-Bot.git)**
+**TicTacToe is currently not running in the main branch because of issues. To start a Version of TicTacToe locally see [TicTacToe](https://github.com/NoWo2000/MOT-Multi-Functional-Bot.git)**
 
 TicTacToe is currently still under development, as there are some problems with the implementation of the input of commands. 
 At the moment, the game can be started exactly once per user with the command 
