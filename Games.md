@@ -13,7 +13,7 @@ To stop a running Number Game, use `/stopnumbergame`.
 
 # Movie Guessing Game 🐼👊
 
-The Movie Guessing Game is a game in which the User is provided a string of Emojis and has to guess the correct movie title. For this implementation the user can choose between to game play modes:
+The Movie Guessing Game, which is started with the `/movieguessinggame` command, is a game in which the User is provided a string of Emojis and has to guess the correct movie title. For this implementation the user can choose between to game play modes:
 
 `/Easy`: In this mode the user has one guess and gets provided with 3-4 answer options through the keyboard (!! Does not work for the web application of telegram!!) and has to pick one of them
 
