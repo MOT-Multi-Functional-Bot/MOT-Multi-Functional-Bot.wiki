@@ -1,4 +1,4 @@
-# Planing
+# Planning
 
 Within the first week, the planning and the structure of the project was put in the foreground. At the beginning the different programming languages were compared in which one could write a Telegram bot, the closer choice thereby vile on Deno and Python. Finally, Python was chosen, because the community and the quality of the available libraries are more mature as the current state of the art.
 After determining the programming language, the basic construct of the Telegram bot was written, which means that the bot can already be accessed via the Telegram application, although it cannot yet fulfill any functionalities at this point.
