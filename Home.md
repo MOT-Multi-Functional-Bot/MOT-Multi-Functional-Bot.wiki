@@ -17,4 +17,4 @@ At the moment users can start three different games by using:
 
 `/tic`
 
-Get more information about each individual game [here](https://github.com/NoWo2000/MOT-Multi-Functional-Bot/wiki/Games) or watch our [Demo](https://user-images.githubusercontent.com/56127795/160804880-32ae12e7-f494-42e6-9d18-e4d420120c67.mp4).
+Get more information about each individual game [here](https://github.com/NoWo2000/MOT-Multi-Functional-Bot/wiki/Games) or watch our [demo](https://user-images.githubusercontent.com/56127795/160804880-32ae12e7-f494-42e6-9d18-e4d420120c67.mp4).
