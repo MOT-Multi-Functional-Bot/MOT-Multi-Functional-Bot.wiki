@@ -13,7 +13,7 @@ For the planning of the project, it was decided that the team would split up.
 
 For the further course of the implementation, the following structure was used as a guideline so that the project can be expanded systematically and in a structured way.
 
-![image](https://user-images.githubusercontent.com/56127795/158974052-9ad8f886-7734-4241-8a0f-20b544260d81.png)
+![image](https://user-images.githubusercontent.com/56127795/161095862-ab9ecc22-f042-49db-9322-7a84e5a25b4a.png)
 
 # Implementation
 
@@ -35,6 +35,14 @@ The following illustration shows a section of how the individual branches were u
 
 # Testing
 
-As with the rest of the project, an orderly and consistent structure for testing should be established. A "testing" directory was created with subfolders that have a uniform naming convention (test_FEATURE/GAME) and in these folders there is a test_FILENAME.py file for each file in which the unit tests for a file are located.
+As with the rest of the project, an orderly and consistent structure for testing should be established. A “testing” directory was created with subfolders that have a uniform naming convention (test_FEATURE/GAME) and in these folders there is a test_FILENAME.py file for each file in which the unit tests for a file are located.
 
 ![image](https://user-images.githubusercontent.com/56127795/158973937-7e8085bd-da32-4249-8575-7932658c2660.png)
+
+
+Overall, various tests have been implemented and realized at the current time. Overall, all of these tests have been implemented and successfully completed.
+
+
+![t1](https://user-images.githubusercontent.com/56127795/161097556-97f0cd59-383b-4c14-98d0-95d0541e67db.png)
+![t2](https://user-images.githubusercontent.com/56127795/161097560-aeca5f41-e122-4495-b98a-60426e85d5df.png)
+
