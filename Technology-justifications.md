@@ -26,3 +26,4 @@ At the moment, the bot is not multiprocessed, which means that performance suffe
 
 ## Python Package
 
+We decided to publish our own package. Including all our 4 games, because we wanted to open the opportunity for everyone to include our games into their own bot. With the package it is possible for everyone to include our games into their bot. For any further information visit the [Package site] or our [games folder].
