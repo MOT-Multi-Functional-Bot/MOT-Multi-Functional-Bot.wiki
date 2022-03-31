@@ -23,3 +23,6 @@ We decided to use Python for the development of this project, because there is a
 ## Scaling of the bot
 
 At the moment, the bot is not multiprocessed, which means that performance suffers when there are 20 players in parallel. In the future, one could try to design the code in such a way that it is multiprocessed, so that several CPU cores with several threats could be used, which would increase usability. [(Multiprocessing Issue)](https://github.com/NoWo2000/MOT-Multi-Functional-Bot/issues/53)
+
+## Python Package
+
