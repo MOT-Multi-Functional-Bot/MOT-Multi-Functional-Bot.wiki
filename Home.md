@@ -11,7 +11,7 @@ At the moment users can start three different games by using:
 
 `/numbergame`
 
-`/MovieGuessingGame`
+`/movieguessinggame`
 
 `/wordle`
 
