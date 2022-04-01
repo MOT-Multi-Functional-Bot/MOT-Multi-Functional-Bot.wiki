@@ -33,6 +33,12 @@ The following illustration shows a section of how the individual branches were u
 
 ![image](https://user-images.githubusercontent.com/56127795/158974400-48281aac-6fe4-4f12-9b04-a67cf9afc5fe.png)
 
+
+To ensure that the user has a perfect user experience, all possible commands of the MOT have also been inserted so that they are always displayed to the user. 
+<img src="https://user-images.githubusercontent.com/56127795/161210305-275948c0-701b-4cd7-a6b9-28e134c6c825.png" width="310" height="672" />
+
+
+
 # Testing
 
 As with the rest of the project, an orderly and consistent structure for testing should be established. A “testing” directory was created with subfolders that have a uniform naming convention (test_FEATURE/GAME) and in these folders there is a test_FILENAME.py file for each file in which the unit tests for a file are located.
